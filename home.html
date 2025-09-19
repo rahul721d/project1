@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CSK Match Highlight</title>
   <style>
+    /* Your CSS styles here */
     body {
       font-family: Arial, sans-serif;
       text-align: center;
@@ -27,7 +28,7 @@
     .photo-container {
       margin: 40px auto;
       max-width: 800px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
     }
 
     img {
@@ -49,25 +50,39 @@
       background-color: #333;
       color: #fff;
     }
+
+    button {
+      margin: 15px;
+      padding: 10px 20px;
+      font-size: 1em;
+      cursor: pointer;
+      background-color: #fdb913;
+      border: none;
+      border-radius: 5px;
+      color: #000;
+    }
   </style>
 </head>
 <body>
-
   <header>
     <h1>Chennai Super Kings Match Moment</h1>
   </header>
 
   <div class="photo-container">
-    <!-- Replace the image URL with your own if needed -->
-    <img src="csk.webp" alt="CSK Match Photo">
-    <div class="caption">
+    <img
+      src="csk.webp"
+      alt="CSK Match Photo"
+    />
+    <div class="caption" id="caption">
       A thrilling moment from the latest CSK match!
     </div>
   </div>
 
-  <footer>
-    &copy; 2025 CSK Fan Page | All rights reserved.
-  </footer>
+  <button id="toggleBtn">Toggle Caption</button>
 
+  <footer>&copy; 2025 CSK Fan Page | All rights reserved.</footer>
+
+  <!-- Link to external JavaScript file -->
+  <script src="name.js"></script>
 </body>
 </html>
